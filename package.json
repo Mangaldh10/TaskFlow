@@ -1,0 +1,54 @@
+{
+  "name": "taskflow",
+  "version": "2.1.0",
+  "description": "A modern, interactive todo list application with stunning animations, gamification features, and intelligent user experience design.",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "dev": "live-server --port=3000",
+    "build": "echo 'No build process needed - vanilla HTML/CSS/JS'",
+    "test": "echo 'No tests specified'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/taskflow.git"
+  },
+  "keywords": [
+    "todo",
+    "task-management",
+    "productivity",
+    "javascript",
+    "css3",
+    "html5",
+    "glassmorphism",
+    "animations",
+    "responsive",
+    "accessibility",
+    "vanilla-js",
+    "local-storage",
+    "multi-user",
+    "gamification"
+  ],
+  "author": {
+    "name": "Mangal Dhakad",
+    "email": "your.email@example.com",
+    "url": "https://github.com/yourusername"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/taskflow/issues"
+  },
+  "homepage": "https://yourusername.github.io/taskflow",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}

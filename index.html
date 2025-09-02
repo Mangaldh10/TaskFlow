@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Smart Task Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="floating-shape shape1"></div>
+        <div class="floating-shape shape2"></div>
+        <div class="floating-shape shape3"></div>
+        <div class="floating-shape shape4"></div>
+        <div class="particle" style="--delay: 0s; --x: 10%; --y: 20%;"></div>
+        <div class="particle" style="--delay: 1s; --x: 80%; --y: 60%;"></div>
+        <div class="particle" style="--delay: 2s; --x: 30%; --y: 80%;"></div>
+        <div class="particle" style="--delay: 3s; --x: 70%; --y: 30%;"></div>
+        <div class="particle" style="--delay: 4s; --x: 50%; --y: 10%;"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">✓</span>
+                TaskFlow
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="hamburger" role="button" aria-label="Toggle navigation menu" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="header">
+                <div class="header-icon">📝</div>
+                <h1 class="animated-title">TaskFlow Dashboard</h1>
+                
+                <!-- Todo List Selector -->
+                <div class="list-selector">
+                    <div class="current-list">
+                        <span class="list-icon">📋</span>
+                        <select id="listSelector" class="list-dropdown">
+                            <option value="default">My Tasks</option>
+                        </select>
+                        <button class="new-list-btn" id="newListBtn" aria-label="Create new todo list">
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <p class="motivational-quote" id="motivationalQuote">Stay organized and productive ✨</p>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">0% Complete</span>
+                </div>
+            </div>
+
+            <div class="add-task">
+                <input type="text" class="task-input" placeholder="✨ Add a new task...">
+                <button class="add-btn" aria-label="Add new task">
+                    <span class="btn-icon">+</span>
+                    Add Task
+                </button>
+            </div>
+
+            <div class="task-controls">
+                <button class="clear-btn" aria-label="Clear all completed tasks">
+                    <span class="btn-icon">🗑️</span>
+                    Clear Completed
+                </button>
+            </div>
+
+            <ul class="todo-list">
+                <!-- Tasks will be dynamically added here -->
+            </ul>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState">
+                <div class="empty-illustration">
+                    <div class="empty-icon">📝</div>
+                    <div class="empty-sparkles">
+                        <span>✨</span>
+                        <span>⭐</span>
+                        <span>✨</span>
+                    </div>
+                </div>
+                <h3 class="empty-title">Ready to get organized?</h3>
+                <p class="empty-message">Add your first task above and start your productivity journey!</p>
+            </div>
+
+            <div class="stats">
+                <div class="stats-item">
+                    <div class="stats-icon">📊</div>
+                    <span class="stats-number">0</span>
+                    Total Tasks
+                </div>
+                <div class="stats-item">
+                    <div class="stats-icon">✅</div>
+                    <span class="stats-number">0</span>
+                    Completed
+                </div>
+                <div class="stats-item">
+                    <div class="stats-icon">⏳</div>
+                    <span class="stats-number">0</span>
+                    Remaining
+                </div>
+            </div>
+            
+            <div class="achievement-popup" id="achievementPopup">
+                <div class="achievement-content">
+                    <div class="achievement-icon">🎉</div>
+                    <div class="achievement-text">
+                        <h3>Great Job!</h3>
+                        <p>You completed a task!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- New List Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Create New Todo List</h3>
+                <button class="modal-close" id="modalClose" aria-label="Close dialog">&times;</button>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="newListName" class="modal-input" placeholder="Enter list name..." maxlength="30">
+                <div class="modal-actions">
+                    <button class="modal-btn cancel-btn" id="cancelBtn" aria-label="Cancel creating new list">Cancel</button>
+                    <button class="modal-btn create-btn" id="createBtn" aria-label="Create new todo list">Create List</button>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
